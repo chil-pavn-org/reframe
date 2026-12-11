@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "question": "The plan falls apart mid-crisis. Two people stay. Who do you trust to hold the line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The one who cites the agreement",
+        "sub": "We said what we owed. After that, we're free.",
+        "type": "signer"
+      },
+      {
+        "id": "B",
+        "text": "The one who stays anyway",
+        "sub": "The agreement ended. Someone still has to live with it.",
+        "type": "stayer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Your father is old. He did not plan for this. You can help, but it would reshape your own life. What do you do first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Send what you can, quietly",
+        "sub": "He carried me before I could agree to anything.",
+        "type": "stayer"
+      },
+      {
+        "id": "B",
+        "text": "Say the plan was his to make",
+        "sub": "Freedom includes facing what you chose not to prepare for.",
+        "type": "signer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "A teacher did the job. Someone says you should be grateful. You:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thank them",
+        "sub": "The work can be the job and still be worth thanks.",
+        "type": "stayer"
+      },
+      {
+        "id": "B",
+        "text": "They did the job they were paid for",
+        "sub": "Doing the job is not a debt I owe on top of it.",
+        "type": "signer"
+      }
+    ]
+  }
+]

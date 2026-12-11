@@ -140,7 +140,10 @@ Two perspectives (keyed by type name) plus a bridge:
 - **One line of dialogue per perspective minimum.** Make it count — it should carry the whole dynamic.
 - **The bridge prompt should create productive tension** — not resolve it. It's the pause before the flip.
 - **HTML rules:** Only `<p>` and `<em>` tags inside content strings.
-- **Length:** 150–250 words per perspective.
+- **One connected narrative.** Each perspective is 4–6 `<p>` blocks that read as one story, not a list of opinions. Open on the author's actual question. Later examples enter with a bridge ("I see it again…", "The same question followed me…"). Never open a paragraph with a topic label ("On children.", "Marriage.").
+- **Don't invent an incident.** If the author asked a question, keep the question. Do not add a phone call, a letter, or an unpaid hour the note never mentioned.
+- **Prefer "but" over a mirrored pair.** "Consent is clean on paper, but life is not." Not "Consent is clean on paper. Life is not clean on paper."
+- **Length:** 150–250 words when the piece is one scene. 200–350 words when you are weaving several of the author's examples into that one story.
 
 ## Canonical Examples to Match
 

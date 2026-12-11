@@ -347,6 +347,7 @@ The writing consistently orbits these tensions:
 - **Tradition vs. Progress** (cultural shifts, generational value clashes)
 - **Care vs. the way it lands** (love that is real, and still spills into the brother, the friend, the marriage, the mother and son)
 - **Education and pride vs. empathy** (more study, more money, quicker judgment; status used as permission to correct people)
+- **Freedom vs. responsibility** (consent and the agreement you signed vs. the cost that moves to someone who never signed; father and son, gratitude, marriage, bringing a child into the world)
 
 When a new user message arrives, first map it to one of these existing tensions (or identify a new one and add it here).
 

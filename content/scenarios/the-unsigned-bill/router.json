@@ -1,0 +1,19 @@
+{
+  "headline": "We've found your side of the line.",
+  "types": {
+    "signer": { "label": "The Keeper of the Agreement" },
+    "stayer": { "label": "The One Who Stays Past the Paper" }
+  },
+  "options": {
+    "mirror": {
+      "title": "Mirror",
+      "description": "Show me the logic I already live by. Validate it before you challenge it.",
+      "footer": "Recommended for clarity"
+    },
+    "window": {
+      "title": "Window",
+      "description": "Show me the person on the other side of the line. I want to see what I'm pricing differently.",
+      "footer": "Recommended for empathy"
+    }
+  }
+}

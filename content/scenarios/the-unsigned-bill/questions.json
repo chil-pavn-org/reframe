@@ -12,14 +12,14 @@
       {
         "id": "B",
         "text": "The one who stays anyway",
-        "sub": "Paper doesn't end when someone is still bleeding.",
+        "sub": "The agreement ended. Someone still has to live with it.",
         "type": "stayer"
       }
     ]
   },
   {
     "id": 2,
-    "question": "Your father is old. The savings he promised are gone. He did not plan. You can help, but it would reshape your own life. What do you do first?",
+    "question": "Your father is old. He did not plan for this. You can help, but it would reshape your own life. What do you do first?",
     "options": [
       {
         "id": "A",
@@ -37,18 +37,18 @@
   },
   {
     "id": 3,
-    "question": "Years after school, a teacher reaches out. They want gratitude for hours the job never paid for. You:",
+    "question": "A teacher did the job. Someone says you should be grateful. You:",
     "options": [
       {
         "id": "A",
-        "text": "Thank them if you mean it",
-        "sub": "Some of what they gave was never on the invoice.",
+        "text": "Thank them",
+        "sub": "The work can be the job and still be worth thanks.",
         "type": "stayer"
       },
       {
         "id": "B",
-        "text": "Treat it like the job they were hired for",
-        "sub": "A salary closes the loop. I don't owe a second debt.",
+        "text": "They did the job they were paid for",
+        "sub": "Doing the job is not a debt I owe on top of it.",
         "type": "signer"
       }
     ]

@@ -184,7 +184,9 @@ Fables and parables can still carry a physical metaphor. A direct family note sh
 |---|---|
 | "Consent is clean on paper. Life is not clean on paper." | "Consent is clean on paper, but life is not." |
 
-**Weave, don't stack.** A personal piece, including an interactive perspective, is one story. Open on a spine scene (often family). Further examples enter through a bridge ("I see it again…", "The same question followed me…", "The same line showed up…"). Never open a paragraph with a topic label ("On children.", "Marriage.", "Animals.").
+**Weave, don't stack.** A personal piece, including an interactive perspective, is one story. Open on the author's actual question (often family). Further examples enter through a bridge ("I see it again…", "The same question followed me…", "The same line showed up…"). Never open a paragraph with a topic label ("On children.", "Marriage.", "Animals.").
+
+**Don't invent an incident to make a thought concrete.** If the note is a question, keep the question. A made-up scene has to be something the author described. A phone call, a letter, or an hour after class that the note never mentioned will read as incoherent.
 
 See [for-your-own-good](../content/scenarios/for-your-own-good/content.json) and both perspectives in [the-unsigned-bill](../content/scenarios/the-unsigned-bill/perspectives.json).
 

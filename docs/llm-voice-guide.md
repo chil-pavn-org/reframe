@@ -178,6 +178,16 @@ When the raw note is a personal observation, write it the way the author speaks.
 
 Fables and parables can still carry a physical metaphor. A direct family note should not sound like one.
 
+**Prefer one sentence with "but" over two parallel sentences that restate the same structure.**
+
+| Instead of | Write |
+|---|---|
+| "Consent is clean on paper. Life is not clean on paper." | "Consent is clean on paper, but life is not." |
+
+**Weave, don't stack.** A personal piece, including an interactive perspective, is one story. Open on a spine scene (often family). Further examples enter through a bridge ("I see it again…", "The same question followed me…", "The same line showed up…"). Never open a paragraph with a topic label ("On children.", "Marriage.", "Animals.").
+
+See [for-your-own-good](../content/scenarios/for-your-own-good/content.json) and both perspectives in [the-unsigned-bill](../content/scenarios/the-unsigned-bill/perspectives.json).
+
 ---
 
 ## Part 3: Transforming Raw Input Into a Blog Post
@@ -234,9 +244,10 @@ Does the topic invite self-reflection about which type you are?
 1. **Find the metaphor first** — before writing a word, what physical object/scene captures this tension?
 2. **Write the takeaway last, but keep it in mind** — know where you're landing before you set out
 3. **Write the opening scene** — drop into the middle of something happening
-4. **Build the arc** — escalate through 2-4 beats
+4. **Build the arc** — escalate through 2-4 beats, each one entering through a bridge from the spine scene (see 2.13). Do not stack topic paragraphs.
 5. **Write the dialogue** — compress the entire dynamic into 1-2 exchanges
 6. **Close with the reframe** — not a summary, a revelation
+7. **Cut mirrored sentences** — if two sentences repeat the same shape, fold them with "but" (see 2.13)
 
 ---
 
@@ -423,3 +434,5 @@ Before finalizing any generated post, verify:
 - [ ] The takeaway is a reframe, not a summary
 - [ ] No advice-list format anywhere in the post
 - [ ] The post could pass for something the author wrote at 11pm, not something a consultant submitted at 9am
+- [ ] Personal and interactive perspectives read as one woven story, not a stack of topic statements
+- [ ] No mirrored sentence pairs where a single "but" would do
